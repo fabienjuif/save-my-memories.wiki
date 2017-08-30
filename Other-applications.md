@@ -1,0 +1,5 @@
+ - [Paperwork](http://paperwork.rocks/) self-hosted, Laravel 4 // Angular - Web desktop (mobile ?)
+ - [DayOne](http://dayoneapp.com/) clood, mac - Desktop / Mobile
+ - [Mail server ?](https://www.reddit.com/r/selfhosted/comments/4ritgx/personal_journal/d5fp2w3/)
+ - [Laverna](https://laverna.cc/) - note taking, self-hosted and opensource version of evernote
+ - [Meemo](https://meemo.minimal-space.de/) - note taking, self-hosted and opensource version of GoogleKeep
