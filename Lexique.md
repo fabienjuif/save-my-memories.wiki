@@ -1,5 +1,5 @@
 ## DailyNote
-This is the main daily note, this is about my daily events that I want to retrieve with ease.
+This is the main daily note, this is about my daily events I want to easily retrieve.
 I have to write a dailynote each day.
 
 ## Note
